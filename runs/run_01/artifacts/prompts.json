@@ -1,0 +1,46 @@
+{
+  "zero-shot": [
+    {
+      "role": "system",
+      "content": "Определи тональность отзыва о товаре: negative, neutral или positive. Верни только один JSON-объект с единственным ключом label и одной из этих меток. Пример формата: {\"label\":\"neutral\"}. Не добавляй пояснений или Markdown."
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: <ТЕКСТ ОТЗЫВА>"
+    }
+  ],
+  "few-shot": [
+    {
+      "role": "system",
+      "content": "Определи тональность отзыва о товаре: negative, neutral или positive. Верни только один JSON-объект с единственным ключом label и одной из этих меток. Пример формата: {\"label\":\"neutral\"}. Не добавляй пояснений или Markdown."
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: Товар так и не пришёл, продавец не выходил на связь "
+    },
+    {
+      "role": "assistant",
+      "content": "{\"label\": \"negative\"}"
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: Шорты прикольные, но сама пижама качества так себе."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"label\": \"neutral\"}"
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: Пришло быстро. Хорошее качество"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"label\": \"positive\"}"
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: <ТЕКСТ ОТЗЫВА>"
+    }
+  ]
+}

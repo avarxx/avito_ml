@@ -1,0 +1,9 @@
+{
+  "platform": "macOS-15.7.7-arm64-arm-64bit-Mach-O",
+  "torch": "2.9.1",
+  "device": "cpu",
+  "processor": "arm",
+  "cuda_name": null,
+  "num_threads": 4,
+  "timed": "Only forward passes over 256 pre-tokenized, padded, device-resident reviews"
+}

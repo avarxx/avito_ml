@@ -1,0 +1,13 @@
+{
+  "model": "TF-IDF char: ручная проверка",
+  "data": "test_full",
+  "n": 8578,
+  "threshold": 0.6,
+  "sent": 1822,
+  "tp": 1488,
+  "fp": 334,
+  "fn": 1364,
+  "precision": 0.8166849615806806,
+  "recall": 0.5217391304347826,
+  "threshold_status": "precision_at_least_0.80"
+}

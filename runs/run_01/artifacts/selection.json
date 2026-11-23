@@ -1,0 +1,68 @@
+{
+  "tfidf_variant": "char",
+  "tfidf_sha256": "a14e24048c3edf863ad460c8201a8bbbbe8948c70d599c52a6fd5966b37d652f",
+  "threshold": 0.6,
+  "threshold_status": "precision_at_least_0.80",
+  "rubert_model": "cointegrated/rubert-tiny2",
+  "rubert_revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "rubert_best_epoch": 2,
+  "rubert_validation_macro_f1": 0.7481267409049591,
+  "rubert_weights_sha256": "b224c1a4a8c0d4c501926959d35b01764726ef48c0018eabe6daacebab650dd5",
+  "generator_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "generator_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "generator_prompt": "few-shot",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 64,
+    "temperature": null,
+    "top_p": null,
+    "top_k": null,
+    "repetition_penalty": 1.0,
+    "use_cache": true,
+    "pad_token_id": 151645,
+    "eos_token_id": 151645
+  },
+  "selected_messages_template": [
+    {
+      "role": "system",
+      "content": "Определи тональность отзыва о товаре: negative, neutral или positive. Верни только один JSON-объект с единственным ключом label и одной из этих меток. Пример формата: {\"label\":\"neutral\"}. Не добавляй пояснений или Markdown."
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: Товар так и не пришёл, продавец не выходил на связь "
+    },
+    {
+      "role": "assistant",
+      "content": "{\"label\": \"negative\"}"
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: Шорты прикольные, но сама пижама качества так себе."
+    },
+    {
+      "role": "assistant",
+      "content": "{\"label\": \"neutral\"}"
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: Пришло быстро. Хорошее качество"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"label\": \"positive\"}"
+    },
+    {
+      "role": "user",
+      "content": "Отзыв: <ТЕКСТ ОТЗЫВА>"
+    }
+  ],
+  "device": "cpu",
+  "seed": 42,
+  "data_hashes": {
+    "train.jsonl": "788204ee731d8d7967ce56a6da0a71b40fea7b668258929d4044fbe928bc51a0",
+    "validation.jsonl": "2b6ca51d8b41b4f43685057552ecaec662968b8efa64ca51f8cb31a8812fbdd3",
+    "test.jsonl": "fa7aa77c5097b8cf07fbd820f161f6e04fcaf89abe2a2d7d1c9a7af5323b5179",
+    "protocol.json": "f7fc6b7f86ec048767b452c34e72b07937daabfbedd79468dfbb3ca599a87cee"
+  }
+}

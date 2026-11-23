@@ -1,0 +1,16 @@
+{
+  "id": "ru-76757",
+  "device": "cpu",
+  "dtype": "float32",
+  "old_label": "positive",
+  "new_label": "positive",
+  "probabilities": {
+    "negative": 0.054536886513233185,
+    "neutral": 0.267711877822876,
+    "positive": 0.6777511835098267
+  },
+  "max_abs_difference": 0.0,
+  "atol": 1e-05,
+  "rtol": 0,
+  "passed": true
+}

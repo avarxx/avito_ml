@@ -1,0 +1,15 @@
+{
+  "id": "ru-76757",
+  "prediction": "positive",
+  "probabilities": {
+    "negative": 0.054536886513233185,
+    "neutral": 0.267711877822876,
+    "positive": 0.6777511835098267
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "num_threads": 4,
+  "max_length": 128,
+  "padding": true,
+  "attn_implementation": "eager"
+}

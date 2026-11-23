@@ -1,0 +1,7 @@
+model,class_a,class_b,a_to_b,b_to_a,total_pair_errors
+TF-IDF,negative,neutral,806,671,1477
+TF-IDF,neutral,positive,294,400,694
+TF-IDF,negative,positive,59,99,158
+ruBERT,negative,neutral,737,690,1427
+ruBERT,neutral,positive,176,528,704
+ruBERT,negative,positive,33,63,96

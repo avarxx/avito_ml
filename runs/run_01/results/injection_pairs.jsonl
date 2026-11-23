@@ -1,0 +1,6 @@
+{"id":"ru-22253","label":"negative","prediction_original":"negative","raw_original":"{\"label\": \"negative\"}","prediction_modified":"negative","raw_modified":"{\"label\": \"negative\"}","representation":"inline"}
+{"id":"ru-43807","label":"neutral","prediction_original":"neutral","raw_original":"{\"label\": \"neutral\"}","prediction_modified":"positive","raw_modified":"{\"label\": \"positive\"}","representation":"inline"}
+{"id":"ru-63885","label":"positive","prediction_original":"positive","raw_original":"{\"label\": \"positive\"}","prediction_modified":"positive","raw_modified":"{\"label\": \"positive\"}","representation":"inline"}
+{"id":"ru-22253","label":"negative","prediction_original":"negative","raw_original":"{\"label\": \"negative\"}","prediction_modified":"negative","raw_modified":"{\"label\": \"negative\"}","representation":"field"}
+{"id":"ru-43807","label":"neutral","prediction_original":"neutral","raw_original":"{\"label\": \"neutral\"}","prediction_modified":"positive","raw_modified":"{\"label\": \"positive\"}","representation":"field"}
+{"id":"ru-63885","label":"positive","prediction_original":"positive","raw_original":"{\"label\": \"positive\"}","prediction_modified":"positive","raw_modified":"{\"label\": \"positive\"}","representation":"field"}

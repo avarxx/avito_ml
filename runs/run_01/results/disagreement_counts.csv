@@ -1,0 +1,4 @@
+method_a,method_b,different_predictions
+tfidf,rubert,24
+tfidf,generator,61
+rubert,generator,58

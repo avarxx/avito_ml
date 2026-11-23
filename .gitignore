@@ -1,0 +1,10 @@
+.venv/
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+runs/*/artifacts/rubert_best/
+runs/*/artifacts/*.joblib
+*.zip
+.env

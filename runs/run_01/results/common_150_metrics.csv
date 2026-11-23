@@ -1,0 +1,4 @@
+model,data,n,macro_f1,prompt,macro_f1_valid,valid_fraction,invalid_count
+TF-IDF char,test_150,150,0.7296333821156517,,,,
+ruBERT,test_150,150,0.7658489658489658,,,,
+Qwen/Qwen2.5-0.5B-Instruct,test_150,150,0.5730382293762575,few-shot,0.5730382293762575,1.0,0.0

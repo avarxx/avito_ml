@@ -1,0 +1,3 @@
+model,variant,data,n,macro_f1,features,fit_and_validation_seconds,selected
+TF-IDF word,word,validation_full,8578,0.7229491719985068,29680,1.169344750000164,False
+TF-IDF char,char,validation_full,8578,0.7290907422927142,60000,7.332247207988985,True
