@@ -8,3 +8,6 @@ runs/*/artifacts/rubert_best/
 runs/*/artifacts/*.joblib
 *.zip
 .env
+sentiment_reviews/runs/run_01/artifacts/rubert_best/
+sentiment_reviews/runs/run_01/artifacts/*.joblib
+**/runs/*/checkpoints/

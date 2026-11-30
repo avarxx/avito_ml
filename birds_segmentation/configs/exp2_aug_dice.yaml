@@ -1,0 +1,19 @@
+base: base.yaml
+
+name: exp2_aug_dice
+
+data:
+  size: 192
+
+loss:
+  name: bce_dice
+  bce_weight: 1.0
+  dice_weight: 1.0
+
+train:
+  epochs: 4
+  lr: 0.001
+  warmup_epochs: 1
+
+augmentation:
+  enabled: true

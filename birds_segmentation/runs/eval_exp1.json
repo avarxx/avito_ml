@@ -1,0 +1,8 @@
+{
+  "split": "val",
+  "images": 1406,
+  "mean_iou": 0.8512779359454802,
+  "checkpoint": "runs/exp1_baseline/checkpoints/best.pt",
+  "threshold": 0.5,
+  "image_size": 160
+}

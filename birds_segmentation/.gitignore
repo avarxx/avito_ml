@@ -1,0 +1,8 @@
+.venv/
+data/
+runs/*/checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.cache/
+.ipynb_checkpoints/

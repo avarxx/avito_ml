@@ -1,0 +1,11 @@
+{
+  "name": "exp3_final",
+  "best_val_iou": 0.890800840993694,
+  "best_epoch": 10,
+  "epochs": 10,
+  "train_seconds": 2349.7469580173492,
+  "parameters": 14328081,
+  "device": "mps",
+  "image_size": 256,
+  "encoder": "resnet18"
+}

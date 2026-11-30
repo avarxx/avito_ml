@@ -1,0 +1,11 @@
+{
+  "name": "exp2_aug_dice",
+  "best_val_iou": 0.8618860014132721,
+  "best_epoch": 4,
+  "epochs": 4,
+  "train_seconds": 652.2298328876495,
+  "parameters": 14328081,
+  "device": "mps",
+  "image_size": 192,
+  "encoder": "resnet18"
+}

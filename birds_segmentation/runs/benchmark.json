@@ -1,0 +1,35 @@
+{
+  "checkpoint": "runs/exp3_final/checkpoints/best.pt",
+  "onnx": "weights/unet.onnx",
+  "quantized": "weights/unet_int8.onnx",
+  "image_size": 256,
+  "batch_size": 8,
+  "iterations": 20,
+  "warmup": 3,
+  "threads": 8,
+  "pytorch": {
+    "seconds_per_batch": 0.35371442915056833,
+    "milliseconds_per_image": 44.21430364382104,
+    "images_per_second": 22.6171152226153,
+    "threads": 8
+  },
+  "onnx_fp32": {
+    "seconds_per_batch": 0.35320517914951777,
+    "milliseconds_per_image": 44.150647393689724,
+    "images_per_second": 22.64972450082184,
+    "threads": 8
+  },
+  "onnx_int8": {
+    "seconds_per_batch": 0.30119680624920875,
+    "milliseconds_per_image": 37.64960078115109,
+    "images_per_second": 26.56070660118766,
+    "threads": 8
+  },
+  "speedup": 1.1743631466593532,
+  "val": {
+    "images": 300,
+    "torch_mean_iou": 0.8946088535798516,
+    "onnx_mean_iou": 0.8948664856986216,
+    "iou_delta": 0.00025763211876994596
+  }
+}

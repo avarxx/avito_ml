@@ -1,0 +1,11 @@
+{
+  "name": "exp1_baseline",
+  "best_val_iou": 0.8609119065286086,
+  "best_epoch": 3,
+  "epochs": 3,
+  "train_seconds": 328.8443908691406,
+  "parameters": 14328081,
+  "device": "mps",
+  "image_size": 160,
+  "encoder": "resnet18"
+}

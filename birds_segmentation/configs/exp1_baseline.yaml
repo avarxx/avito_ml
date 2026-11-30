@@ -1,0 +1,19 @@
+base: base.yaml
+
+name: exp1_baseline
+
+data:
+  size: 160
+
+loss:
+  name: bce
+  bce_weight: 1.0
+  dice_weight: 0.0
+
+train:
+  epochs: 3
+  lr: 0.001
+  warmup_epochs: 0
+
+augmentation:
+  enabled: false

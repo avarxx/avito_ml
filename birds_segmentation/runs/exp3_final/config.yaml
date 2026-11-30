@@ -1,0 +1,40 @@
+name: exp3_final
+seed: 42
+device: mps
+data:
+  size: 256
+  batch_size: 16
+  val_batch_size: 32
+  num_workers: 8
+model:
+  encoder: resnet18
+  pretrained: true
+  decoder_channels:
+  - 256
+  - 128
+  - 64
+  - 32
+  classes: 1
+loss:
+  name: bce_dice
+  bce_weight: 1.0
+  dice_weight: 1.0
+train:
+  epochs: 10
+  lr: 0.001
+  encoder_lr_mult: 0.1
+  weight_decay: 0.0001
+  warmup_epochs: 1
+  save_last: true
+augmentation:
+  enabled: true
+  crop_scale:
+  - 0.7
+  - 1.0
+  horizontal_flip: 0.5
+  rotation: 10
+  color_jitter: 0.2
+  blur: 0.1
+inference:
+  threshold: 0.5
+  batch_size: 16
