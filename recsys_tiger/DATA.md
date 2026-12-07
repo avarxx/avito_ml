@@ -34,4 +34,4 @@ for seq in train.values():
 
 ## Источник
 
-GroupLens, University of Minnesota. Цитировать: F. Maxwell Harper, Joseph A. Konstan, *The MovieLens Datasets: History and Context* (2015). Условия — в `ml-100k/README` в архиве. Исходные записи и готовые JSON в репозиторий не выкладывать; для распространения и коммерции нужно разрешение.
+GroupLens, University of Minnesota. Цитировать: F. Maxwell Harper, Joseph A. Konstan, *The MovieLens Datasets: History and Context* (2015). Условия — в `ml-100k/README` в архиве.
