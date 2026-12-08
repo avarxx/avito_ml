@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "mode": "history",
+  "threads": 4,
+  "batch_size": 1024,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 5.0,
+  "max_epochs": 15,
+  "patience": 3,
+  "min_delta": 1e-05,
+  "history_epochs": 5,
+  "collaborative": {
+    "factors": 32,
+    "iterations": 12,
+    "regularization": 0.1,
+    "confidence": 20.0,
+    "seed": 42,
+    "threads": 4
+  },
+  "collaborative_control": true
+}

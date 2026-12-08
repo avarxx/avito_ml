@@ -1,0 +1,8 @@
+{
+  "rows": 200000,
+  "roc_auc": 0.6542070198453345,
+  "logloss": 0.30275418488955164,
+  "ctr": 0.096145,
+  "prediction_mean": 0.09662164951397899,
+  "evaluation": "official development validation, repeatedly used"
+}

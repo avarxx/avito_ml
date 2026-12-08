@@ -1,0 +1,281 @@
+{
+  "overview": [
+    {
+      "split": "train",
+      "rows": 1072537,
+      "users": 534835,
+      "items": 94636,
+      "requests": 973718,
+      "sessions": 725787,
+      "minute_min": 0,
+      "minute_max": 2879,
+      "ctr": 0.09503821313390587
+    },
+    {
+      "split": "val",
+      "rows": 200000,
+      "users": 126406,
+      "items": 43050,
+      "requests": 182383,
+      "sessions": 138808,
+      "minute_min": 2880,
+      "minute_max": 3839,
+      "ctr": 0.096145
+    },
+    {
+      "split": "test",
+      "rows": 200000,
+      "users": 121700,
+      "items": 44509,
+      "requests": 180153,
+      "sessions": 130229,
+      "minute_min": 3840,
+      "minute_max": 4319,
+      "ctr": null
+    }
+  ],
+  "split_overlap_checks": {
+    "train/val/row_id": 0,
+    "train/val/session_id": 0,
+    "train/val/request_id": 0,
+    "train/test/row_id": 0,
+    "train/test/session_id": 0,
+    "train/test/request_id": 0,
+    "val/test/row_id": 0,
+    "val/test/session_id": 0,
+    "val/test/request_id": 0
+  },
+  "cold_start": [
+    {
+      "split": "val",
+      "new_item_fraction": 0.044525,
+      "new_device_fraction": 0.517525
+    },
+    {
+      "split": "test",
+      "new_item_fraction": 0.053775,
+      "new_device_fraction": 0.540905
+    }
+  ],
+  "history": [
+    {
+      "split": "train",
+      "empty_fraction": 0.3996486834486829,
+      "mean": 4.789974611598481,
+      "p50": 1.0,
+      "p99": 49.0,
+      "maximum": 208,
+      "previous_impressions": 2760454
+    },
+    {
+      "split": "val",
+      "empty_fraction": 0.338845,
+      "mean": 6.470045,
+      "p50": 2.0,
+      "p99": 70.0,
+      "maximum": 222,
+      "previous_impressions": 902565
+    },
+    {
+      "split": "test",
+      "empty_fraction": 0.31794,
+      "mean": 7.374375,
+      "p50": 2.0,
+      "p99": 80.0,
+      "maximum": 266,
+      "previous_impressions": 1054964
+    }
+  ],
+  "embeddings": [
+    {
+      "modality": "text",
+      "dimension": 384,
+      "items": 140823,
+      "valid_fraction": 1.0,
+      "median_norm": 0.9999999403953552
+    },
+    {
+      "modality": "image",
+      "dimension": 512,
+      "items": 140823,
+      "valid_fraction": 0.9899093187902545,
+      "median_norm": 1.0000001192092896
+    }
+  ],
+  "candidate_catalog_coverage": {
+    "train": 1.0,
+    "val": 1.0,
+    "test": 1.0
+  },
+  "validation_slices": [
+    {
+      "group": "all",
+      "rows": 200000,
+      "positives": 19229,
+      "ctr": 0.096145,
+      "auc": 0.6542070198453345,
+      "logloss": 0.30275418488955164
+    },
+    {
+      "group": "new item",
+      "rows": 8905,
+      "positives": 1040,
+      "ctr": 0.11678832116788321,
+      "auc": 0.6353357132378111,
+      "logloss": 0.3483674715826211
+    },
+    {
+      "group": "known item",
+      "rows": 191095,
+      "positives": 18189,
+      "ctr": 0.09518302415029174,
+      "auc": 0.654741504111301,
+      "logloss": 0.30062861217440057
+    },
+    {
+      "group": "new device",
+      "rows": 103505,
+      "positives": 9714,
+      "ctr": 0.09385053862132264,
+      "auc": 0.6353012120459254,
+      "logloss": 0.30071595605382995
+    },
+    {
+      "group": "known device",
+      "rows": 96495,
+      "positives": 9515,
+      "ctr": 0.09860614539613452,
+      "auc": 0.6715907184828882,
+      "logloss": 0.30494048340907454
+    },
+    {
+      "group": "no supplied history",
+      "rows": 129373,
+      "positives": 10727,
+      "ctr": 0.08291529144411894,
+      "auc": 0.629000683327816,
+      "logloss": 0.2775180686069901
+    },
+    {
+      "group": "has supplied history",
+      "rows": 70627,
+      "positives": 8502,
+      "ctr": 0.12037889192518442,
+      "auc": 0.6635766440562926,
+      "logloss": 0.34898115293044
+    },
+    {
+      "group": "without image",
+      "rows": 1359,
+      "positives": 119,
+      "ctr": 0.0875643855776306,
+      "auc": 0.690309026836541,
+      "logloss": 0.278906762330696
+    },
+    {
+      "group": "with image",
+      "rows": 198641,
+      "positives": 19110,
+      "ctr": 0.09620370416983402,
+      "auc": 0.6539990280390466,
+      "logloss": 0.30291733674268106
+    }
+  ],
+  "model_metrics": {
+    "auc": 0.6542070198453345,
+    "logloss": 0.30275418488955164,
+    "average_precision": 0.1678726975789829
+  },
+  "figures": [
+    {
+      "name": "eda_01_split_target",
+      "axes": 3
+    },
+    {
+      "name": "eda_02_time",
+      "axes": 2
+    },
+    {
+      "name": "eda_03_categories",
+      "axes": 2
+    },
+    {
+      "name": "eda_04_price_distribution",
+      "axes": 2
+    },
+    {
+      "name": "eda_05_price_ctr",
+      "axes": 2
+    },
+    {
+      "name": "eda_06_numeric",
+      "axes": 3
+    },
+    {
+      "name": "eda_07_flags",
+      "axes": 3
+    },
+    {
+      "name": "eda_08_missing",
+      "axes": 1
+    },
+    {
+      "name": "eda_09_categories_unknown",
+      "axes": 2
+    },
+    {
+      "name": "eda_10_cold_popularity",
+      "axes": 2
+    },
+    {
+      "name": "eda_11_request_session",
+      "axes": 2
+    },
+    {
+      "name": "eda_12_history_coverage",
+      "axes": 2
+    },
+    {
+      "name": "eda_13_history_sources",
+      "axes": 2
+    },
+    {
+      "name": "eda_14_embeddings",
+      "axes": 2
+    },
+    {
+      "name": "eda_15_history_similarity",
+      "axes": 2
+    },
+    {
+      "name": "eda_16_model_quality",
+      "axes": 4
+    },
+    {
+      "name": "eda_17_quality_history",
+      "axes": 2
+    },
+    {
+      "name": "eda_18_quality_slices",
+      "axes": 2
+    },
+    {
+      "name": "eda_19_model_comparison",
+      "axes": 2
+    },
+    {
+      "name": "eda_20_views_ablation",
+      "axes": 2
+    }
+  ],
+  "plot_count": 20,
+  "axes_count": 44,
+  "semantic_sample": {
+    "split": "train",
+    "seed": 42,
+    "rows": 10000,
+    "same_item_excluded": true
+  },
+  "feature_decisions": "See final table",
+  "test_usage": "Only unlabeled descriptive aggregates; not fitting or model selection"
+}

@@ -1,0 +1,13 @@
+data
+cache*
+.build
+.venv
+runs
+.git
+*.zip
+.chart-data-*
+**/.chart-data-*
+.DS_Store
+**/.DS_Store
+__pycache__
+**/__pycache__

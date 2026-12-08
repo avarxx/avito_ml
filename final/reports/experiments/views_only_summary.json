@@ -1,0 +1,24 @@
+{
+  "periods": {
+    "full": {
+      "mean_auc": {
+        "all_history": 0.6535609189925465,
+        "views": 0.653401238548036,
+        "views_cos": 0.6533862624785005,
+        "views_cos_no_exposure": 0.6308555952531462
+      }
+    },
+    "day0_day1": {
+      "mean_auc": {
+        "all_history": 0.6545550872518013,
+        "views": 0.6540938879961387,
+        "views_cos": 0.6541379226299064,
+        "views_cos_no_exposure": 0.6366823618216266
+      }
+    }
+  },
+  "seeds": [
+    42,
+    7
+  ]
+}

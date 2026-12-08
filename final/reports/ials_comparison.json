@@ -1,0 +1,153 @@
+{
+  "models": {
+    "retained": {
+      "auc": 0.6539621131012914,
+      "logloss": 0.3028427917395339
+    },
+    "ials": {
+      "auc": 0.6542070198453345,
+      "logloss": 0.30275418488955164
+    }
+  },
+  "delta_auc": 0.0002449067440430941,
+  "seed": 42,
+  "training_rows": 1072537,
+  "validation_rows": 200000,
+  "history_epochs": 5,
+  "trainable_parameters": 228150,
+  "updated_parameter_groups": {
+    "embeddings.": true,
+    "text.": true,
+    "image.": true,
+    "item_encoder.": true,
+    "source.": true,
+    "attention.": true,
+    "history_projection.": true,
+    "head.": true
+  },
+  "factor_fit": {
+    "devices": 534835,
+    "items": 93027,
+    "unique_pairs": 341560,
+    "hour_zero_excluded": 31436,
+    "fit_split": "train",
+    "labels_used": false,
+    "event_policy": "supplied views with hours_before_training > 0",
+    "duplicate_policy": "one binary device-item edge"
+  },
+  "coverage": {
+    "train": {
+      "rows": 1072537,
+      "candidate_fraction": 0.9207122924430579,
+      "profile_fraction": 0.38332663581769205,
+      "usable_fraction": 0.3481558211977769
+    },
+    "val": {
+      "rows": 200000,
+      "candidate_fraction": 0.907125,
+      "profile_fraction": 0.34544,
+      "usable_fraction": 0.30955
+    }
+  },
+  "training_seconds": 356.23,
+  "checkpoint_sha256": "0fc9c306f00ecc3141c563f4ebdd3d787d71c4ca16b842f33673f4758d78c31e",
+  "training_scope": "joint content encoder, attention, head; frozen PLE and iALS",
+  "matched_control_run": false,
+  "limitations": [
+    "One seed and one repeatedly used validation period",
+    "Previous checkpoint used a different training/selection schedule; delta does not isolate iALS"
+  ],
+  "epochs": [
+    {
+      "stage": "ple",
+      "epoch": 1,
+      "auc": 0.6498303426005241,
+      "loss": 0.3030209356579174,
+      "seconds": 15.87
+    },
+    {
+      "stage": "ple",
+      "epoch": 2,
+      "auc": 0.6527884955721893,
+      "loss": 0.3007212494949768,
+      "seconds": 13.03
+    },
+    {
+      "stage": "ple",
+      "epoch": 3,
+      "auc": 0.6533876232201594,
+      "loss": 0.3000791657107822,
+      "seconds": 12.58
+    },
+    {
+      "stage": "ple",
+      "epoch": 4,
+      "auc": 0.6530699422573363,
+      "loss": 0.29966057880522096,
+      "seconds": 12.9
+    },
+    {
+      "stage": "ple",
+      "epoch": 5,
+      "auc": 0.6536965829221457,
+      "loss": 0.29924730550030026,
+      "seconds": 13.14
+    },
+    {
+      "stage": "ple",
+      "epoch": 6,
+      "auc": 0.6523055050671733,
+      "loss": 0.2987485023154433,
+      "seconds": 13.47
+    },
+    {
+      "stage": "ple",
+      "epoch": 7,
+      "auc": 0.6535653720412011,
+      "loss": 0.298454023171962,
+      "seconds": 13.54
+    },
+    {
+      "stage": "ple",
+      "epoch": 8,
+      "auc": 0.653288915796975,
+      "loss": 0.2980912601204478,
+      "seconds": 13.06
+    },
+    {
+      "stage": "history",
+      "epoch": 1,
+      "auc": 0.6539078386400401,
+      "loss": 0.2978518556762136,
+      "seconds": 38.46
+    },
+    {
+      "stage": "history",
+      "epoch": 2,
+      "auc": 0.6540272358093107,
+      "loss": 0.29775224686393514,
+      "seconds": 38.54
+    },
+    {
+      "stage": "history",
+      "epoch": 3,
+      "auc": 0.6541676558618431,
+      "loss": 0.2976898771001655,
+      "seconds": 43.09
+    },
+    {
+      "stage": "history",
+      "epoch": 4,
+      "auc": 0.6544050217093256,
+      "loss": 0.29760158903041806,
+      "seconds": 53.37
+    },
+    {
+      "stage": "history",
+      "epoch": 5,
+      "auc": 0.6542070198453345,
+      "loss": 0.297450626377287,
+      "seconds": 57.66
+    }
+  ]
+}

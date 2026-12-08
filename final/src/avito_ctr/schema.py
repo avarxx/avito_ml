@@ -1,0 +1,2 @@
+CATS = ['category', 'subcategory', 'product_kind', 'clothing_kind', 'listing_kind', 'sale_kind', 'condition_clothing', 'condition_furniture', 'color', 'availability', 'shoe_size', 'size', 'brand', 'audience', 'shoe_kind_women', 'shoe_kind_men', 'bag_kind', 'material', 'product_type', 'materials', 'lighting_kind', 'season', 'condition']
+NUMS = ['price', 'image_count', 'seller_rating', 'seller_reviews', 'delivery_available', 'seller_is_pro']
