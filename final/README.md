@@ -9,6 +9,7 @@
 ## Что внутри
 
 - [Прогнозы для test](outputs/test_predictions.csv) — готовый CSV для сдачи: `row_id,click_probability`.
+- [Обученная модель](models/history_s42.pt) — веса нейроранкера, PLE и факторы iALS.
 - [EDA](notebooks/01_eda.ipynb) — данные, графики и выводы.
 - [Архитектура и выбор модели](docs/architecture.md) — решение и результаты гипотез.
 - [Презентация](presentation/avito_ctr.pptx) — 10 слайдов.
@@ -26,9 +27,9 @@ pip install -r requirements.txt
 pip install --no-deps -e .
 ```
 
-В `data/` нужны `train.parquet`, `val.parquet`, `test.parquet`, `item_embeddings.parquet` и `sample_submission.csv`. Веса `history_s42.pt` положите в `models/`. Checkpoint включает нейроранкер, PLE, факторы iALS и нормировку признаков.
+В `data/` нужны `train.parquet`, `val.parquet`, `test.parquet`, `item_embeddings.parquet` и `sample_submission.csv`. Готовые веса находятся в `models/history_s42.pt`. Checkpoint включает нейроранкер, PLE, факторы iALS и нормировку признаков.
 
-Датасет не публикуется. Test-прогнозы лежат в `outputs/test_predictions.csv`; веса передаются отдельно в архиве для сдачи.
+Датасет не публикуется. Test-прогнозы и обученная модель включены в репозиторий и архив для сдачи.
 
 ## Прогнозы и оценка
 

@@ -9,6 +9,7 @@ data/
 outputs/*
 !outputs/test_predictions.csv
 models/*.pt
+!models/history_s42.pt
 *.zip
 .DS_Store
 .chart-data-*/
