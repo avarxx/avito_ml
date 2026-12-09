@@ -7,7 +7,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 DIRECTORIES = {'src', 'configs', 'tests', 'docs', 'notebooks', 'reports', 'presentation', 'scripts'}
-FILES = {'README.md', 'requirements.txt', 'pyproject.toml', 'run.py', '.gitignore', '.dockerignore', 'Dockerfile'}
+FILES = {'README.md', 'requirements.txt', 'pyproject.toml', 'run.py', '.gitignore', '.dockerignore', 'Dockerfile', 'outputs/test_predictions.csv'}
 
 
 def digest(path):
@@ -30,7 +30,7 @@ def main():
             continue
         if rel.parts[0] in DIRECTORIES or str(rel) in FILES:
             source.append(p)
-    private = source + [ROOT/'models/history_s42.pt', ROOT/'outputs/test_predictions.csv', ROOT/'outputs/test_predictions.json', ROOT/'outputs/val_predictions.csv']
+    private = source + [ROOT/'models/history_s42.pt', ROOT/'outputs/test_predictions.json', ROOT/'outputs/val_predictions.csv']
     manifest = {}
     for name, files in [('avito_ctr_source.zip', source), ('avito_ctr_submission.zip', private)]:
         output = args.output_dir / name
@@ -43,7 +43,8 @@ def main():
             names = z.namelist()
             assert all('/data/' not in n and '/cache/' not in n and '.parquet' not in n for n in names)
             if name.endswith('source.zip'):
-                assert not any('/models/' in n or '/outputs/' in n for n in names)
+                assert not any('/models/' in n or ('/outputs/' in n and n != 'avito_ctr/outputs/test_predictions.csv') for n in names)
+            assert names.count('avito_ctr/outputs/test_predictions.csv') == 1
         manifest[name] = dict(bytes=output.stat().st_size, sha256=digest(output), files=len(files), raw_dataset_included=False)
     (args.output_dir/'manifest.json').write_text(json.dumps(manifest, indent=2)+'\n')
     print(json.dumps(manifest, indent=2))

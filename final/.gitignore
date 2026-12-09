@@ -6,7 +6,8 @@ __pycache__/
 cache*/
 runs/
 data/
-outputs/
+outputs/*
+!outputs/test_predictions.csv
 models/*.pt
 *.zip
 .DS_Store
